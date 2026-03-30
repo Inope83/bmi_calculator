@@ -241,18 +241,6 @@ MIT License
 
 ---
 
-## ❓ FAQ
-
-**Q: What is BMI?**
-A: BMI (Body Mass Index) is a measurement that uses height and weight to estimate body fat.
-
-**Q: Is BMI accurate?**
-A: It is generally accurate but does not account for muscle mass or body composition.
-
-**Q: Does this app require internet?**
-A: No, it works completely offline.
-
----
 
 ## 📞 Contact
 
