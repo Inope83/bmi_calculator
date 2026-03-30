@@ -98,7 +98,7 @@ assets/screenshots/
 git clone https://github.com/Inope83/bmi_calculator.git
 
 # Navigate into project
-cd bmi_calculator_pro
+cd bmi_calculator
 
 # Install dependencies
 flutter pub get
