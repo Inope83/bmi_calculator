@@ -77,14 +77,16 @@ Calculate your Body Mass Index instantly, get personalized health insights, and 
 assets/screenshots/
 ├── home.jpg
 ├── normal.jpg
+├── overweight.jpg
 └── obese.jpg
 ```
 ## 📱 Screenshots
 
 <div align="center">
-  <img src="assets/screenshots/home.jpg" width="280" alt="Home Screen"/>
-  <img src="assets/screenshots/normal.jpg" width="280" alt="Normal Result"/>
-  <img src="assets/screenshots/obese.jpg" width="280" alt="Obese Result"/>
+  <img src="assets/screenshots/home.jpg" width="200" alt="Home Screen"/>
+  <img src="assets/screenshots/normal.jpg" width="200" alt="normal Result"/>
+  <img src="assets/screenshots/overweight.jpg" width="200" alt="overweihgt Result"/>
+  <img src="assets/screenshots/obese.jpg" width="200" alt="Obese Result"/>
 </div>
 
 ---
