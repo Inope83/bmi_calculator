@@ -79,7 +79,13 @@ assets/screenshots/
 ├── normal.jpg
 └── obese.jpg
 ```
+## 📱 Screenshots
 
+<div align="center">
+  <img src="assets/screenshots/home.jpg" width="280" alt="Home Screen"/>
+  <img src="assets/screenshots/normal.jpg" width="280" alt="Normal Result"/>
+  <img src="assets/screenshots/obese.jpg" width="280" alt="Obese Result"/>
+</div>
 
 ---
 
